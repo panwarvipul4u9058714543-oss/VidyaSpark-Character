@@ -1,0 +1,50 @@
+# Dependencies & build outputs
+node_modules/
+playground/node_modules/
+playground/dist/
+dist/
+build/
+rive-project/build/
+.vite/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# OS & editor files
+.DS_Store
+._*
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary render directories, scratch & logs
+tmp/
+temp/
+scratch/
+*.tmp
+*.bak
+*.log
+validation/tmp/
+validation/screenshots/tmp/
+artwork/intermediate/tmp/
+
+# Test & coverage caches
+coverage/
+.nyc_output/
+
+# Secrets, credentials & local environment files (never commit)
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*secret*.json
+*token*.json

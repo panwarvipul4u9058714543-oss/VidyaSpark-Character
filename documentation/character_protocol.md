@@ -1,6 +1,6 @@
 # VidyaSpark Technology-Independent Character Behavior Protocol
 
-**Implementation:** [`playground/src/character-controller/protocol.ts`](file:///Users/apple/Downloads/VidyaSpark-Character/playground/src/character-controller/protocol.ts), [`educationalMappings.ts`](file:///Users/apple/Downloads/VidyaSpark-Character/playground/src/character-controller/educationalMappings.ts), [`speechSync.ts`](file:///Users/apple/Downloads/VidyaSpark-Character/playground/src/character-controller/speechSync.ts), [`RiveCharacterAdapter.ts`](file:///Users/apple/Downloads/VidyaSpark-Character/playground/src/character-controller/RiveCharacterAdapter.ts)  
+**Implementation:** [`playground/src/character-controller/protocol.ts`](../playground/src/character-controller/protocol.ts), [`educationalMappings.ts`](../playground/src/character-controller/educationalMappings.ts), [`speechSync.ts`](../playground/src/character-controller/speechSync.ts), [`RiveCharacterAdapter.ts`](../playground/src/character-controller/RiveCharacterAdapter.ts)  
 **Design Goal:** Decouple VidyaSpark's AI tutoring & pedagogical logic from any specific animation renderer. The host app emits declarative, validated `CharacterCommand` JSON payloads; concrete runtime adapters (`RiveCharacterAdapter`, or future Spine/Live2D/Three.js adapters implementing `ICharacterRuntimeAdapter`) translate those commands onto the underlying character engine.  
 **Verification Status:** Protocol validator, educational mappings, speech scheduler, and mock-bound adapter unit tests pass (`18/18` Vitest suites + Vite TypeScript build clean, `#28`); live headless Chrome QA against the final `.riv` asset is **Pending**.
 
@@ -83,7 +83,7 @@ Incoming `CharacterCommand` payloads accept **partial updates** in either flat f
 
 ## 4. Default Pedagogical Mappings (11 Educational Events + 5 Composition Demos)
 
-Configurable via `createEducationalMapper(overrides)` in [`educationalMappings.ts`](file:///Users/apple/Downloads/VidyaSpark-Character/playground/src/character-controller/educationalMappings.ts):
+Configurable via `createEducationalMapper(overrides)` in [`educationalMappings.ts`](../playground/src/character-controller/educationalMappings.ts):
 
 ### 4.1 The 11 Canonical VidyaSpark Educational Events
 | # | Event ID | Category | Activity | Emotion | Gesture | Key Gaze / Head / Triggers |
@@ -112,7 +112,7 @@ Designed specifically to prove zero-collision parallel execution across Rive lay
 
 ## 5. Speech & Viseme Synchronization Architecture (Honest Distinction)
 
-`SpeechVisemeScheduler` in [`speechSync.ts`](file:///Users/apple/Downloads/VidyaSpark-Character/playground/src/character-controller/speechSync.ts) cleanly separates **two explicitly tagged modes** (`SpeechSyncMode`):
+`SpeechVisemeScheduler` in [`speechSync.ts`](../playground/src/character-controller/speechSync.ts) cleanly separates **two explicitly tagged modes** (`SpeechSyncMode`):
 
 | Aspect | Mode 1: Real Audio-Clock-Synced Lip-Sync (`"audio-synced"`) | Mode 2: Simulated Speech Approximation (`"simulated-approximation"`) |
 |---|---|---|

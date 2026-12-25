@@ -3,7 +3,7 @@
 **Project:** VidyaSpark 2.5D Interactive Character (Sir Isaac Newton)  
 **Audit Target:** Neutral 2.5D Native Rive Vector Character (`rive-project/scene.rml`) & Disk Exports (`exports/runtime/vidyaspark_newton_neutral.riv`, `exports/editable/vidyaspark_newton_neutral.rev`)  
 **Visual Authorities:**  
-- `#1 Original`: [`references/original/fbc58034a3871f099f91b4a0f9d313b1.jpg`](file:///Users/apple/Downloads/VidyaSpark-Character/references/original/fbc58034a3871f099f91b4a0f9d313b1.jpg) (active `700 × 1000 px`, excluding VectorStock footer)  
+- `#1 Original`: [`references/original/fbc58034a3871f099f91b4a0f9d313b1.jpg`](../../references/original/fbc58034a3871f099f91b4a0f9d313b1.jpg) (active `700 × 1000 px`, excluding VectorStock footer)  
 - User Checkpoint 1 Balloon-Cheek Close-Up Feedback: `/Users/apple/.gemini/antigravity/brain/712fce43-672e-4471-af6f-e0f4293bcc61/.user_uploaded/media_1798001742690_5013549f.jpg`  
 
 **QA Auditor:** Hostile Visual Fidelity & Rive QA Verifier (`visual-verifier`)  
@@ -38,8 +38,8 @@ Signed-in `rive 1.16.0` builds verified cleanly (`0 errors, 0 warnings`), and bo
 ### 2.2 Verified Disk Exports (`rive 1.16.0` Signed-In Build)
 | Export Artifact | Path | Exact Disk Size | Binary / Freshness Verification |
 |---|---|---:|---|
-| **Runtime `.riv`** | [`exports/runtime/vidyaspark_newton_neutral.riv`](file:///Users/apple/Downloads/VidyaSpark-Character/exports/runtime/vidyaspark_newton_neutral.riv) | **`125,104 B`** (`122.2 KB`) | **VALID** — `RIVE\x07\x06` magic header; generated after `scene.rml` (`10:49:29` vs `10:49:00`); well under `< 150–300 KB` mobile budget |
-| **Editable `.rev`** | [`exports/editable/vidyaspark_newton_neutral.rev`](file:///Users/apple/Downloads/VidyaSpark-Character/exports/editable/vidyaspark_newton_neutral.rev) | **`209,140 B`** (`204.2 KB`) | **VALID** — non-empty Rive editor archive (`ART` payload header); generated after `scene.rml` (`10:49:29` vs `10:49:00`) |
+| **Runtime `.riv`** | [`exports/runtime/vidyaspark_newton_neutral.riv`](../../exports/runtime/vidyaspark_newton_neutral.riv) | **`125,104 B`** (`122.2 KB`) | **VALID** — `RIVE\x07\x06` magic header; generated after `scene.rml` (`10:49:29` vs `10:49:00`); well under `< 150–300 KB` mobile budget |
+| **Editable `.rev`** | [`exports/editable/vidyaspark_newton_neutral.rev`](../../exports/editable/vidyaspark_newton_neutral.rev) | **`209,140 B`** (`204.2 KB`) | **VALID** — non-empty Rive editor archive (`ART` payload header); generated after `scene.rml` (`10:49:29` vs `10:49:00`) |
 
 ### 2.3 Scene Complexity & Mobile Performance Profile (`rive-project/scene.rml`)
 | Metric | Measured Value | Assessment |
@@ -56,7 +56,7 @@ Signed-in `rive 1.16.0` builds verified cleanly (`0 errors, 0 warnings`), and bo
 | `<DrawRules>` / `<DrawTarget>` | `7` / `7` | Preserves semantic hierarchy with exact Z-interleaving |
 
 ### 2.4 Rig Hierarchy & Occluded Geometry Audit
-Verified directly in [`rive-project/scene.rml`](file:///Users/apple/Downloads/VidyaSpark-Character/rive-project/scene.rml):
+Verified directly in [`rive-project/scene.rml`](../../rive-project/scene.rml):
 - **Root Hierarchy:** `CharacterRoot` → `GroundShadow`, `BodyRoot`, `HeadRoot`.
 - **Modular 7-Cluster Wig:** `BackWigMass`, `WigInnerShadow`, `FrontWig` (`CrownCurls`, `LeftUpperRolls`, `LeftLowerRinglets`, `RightUpperRolls`, `RightLowerRinglets`).
 - **Modular Facial Features:** `FaceBase` (`FaceSilhouette`, `FaceShading25D`, `FaceHighlights`, `ChinCleft`), `LeftEye` & `RightEye` (clipped `EyeOpening` → `Sclera`, `ScleraLidShadow`, `PupilGroup`, `UpperEyelid`, `LowerEyelid`), `ForeheadWrinkle`, `LeftEyebrow`, `RightEyebrow`, `Mouth`, `Nose`.
@@ -67,7 +67,7 @@ Verified directly in [`rive-project/scene.rml`](file:///Users/apple/Downloads/Vi
 
 ## 3. Round 3 Balloon-Cheek & 50% Overlay Alignment Audit
 
-Directly audited via [`checkpoint1_cheeks_comparison.png`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/comparisons/checkpoint1_cheeks_comparison.png) and [`checkpoint1_overlay_alignment.png`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/comparisons/checkpoint1_overlay_alignment.png) against both `#1 Original` and the user's pre-upgrade close-up crop:
+Directly audited via [`checkpoint1_cheeks_comparison.png`](../comparisons/checkpoint1_cheeks_comparison.png) and [`checkpoint1_overlay_alignment.png`](../comparisons/checkpoint1_overlay_alignment.png) against both `#1 Original` and the user's pre-upgrade close-up crop:
 
 | Round 3 Focused Criterion | Grade | Observed Evidence |
 |---|---|---|
@@ -102,13 +102,13 @@ Directly audited via [`checkpoint1_cheeks_comparison.png`](file:///Users/apple/D
 
 ## 5. Verification Artifacts & Comparison Plates
 
-- **Side-by-Side Comparison Plate:** [`validation/comparisons/checkpoint1_side_by_side.png`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/comparisons/checkpoint1_side_by_side.png)
-- **Dedicated Balloon Cheeks & Lower-Face 1:1 Close-Up Comparison:** [`validation/comparisons/checkpoint1_cheeks_comparison.png`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/comparisons/checkpoint1_cheeks_comparison.png)
-- **Full-Character 50% Blended Alignment Overlay Plate:** [`validation/comparisons/checkpoint1_overlay_alignment.png`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/comparisons/checkpoint1_overlay_alignment.png)
-- **3×2 Close-Up Detail Audit Plate:** [`validation/comparisons/checkpoint1_detail_comparison.png`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/comparisons/checkpoint1_detail_comparison.png)
-- **Multi-Resolution Mobile Legibility Plate (`512 / 256 / 128 px`):** [`validation/comparisons/checkpoint1_multi_size.png`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/comparisons/checkpoint1_multi_size.png)
+- **Side-by-Side Comparison Plate:** [`validation/comparisons/checkpoint1_side_by_side.png`](../comparisons/checkpoint1_side_by_side.png)
+- **Dedicated Balloon Cheeks & Lower-Face 1:1 Close-Up Comparison:** [`validation/comparisons/checkpoint1_cheeks_comparison.png`](../comparisons/checkpoint1_cheeks_comparison.png)
+- **Full-Character 50% Blended Alignment Overlay Plate:** [`validation/comparisons/checkpoint1_overlay_alignment.png`](../comparisons/checkpoint1_overlay_alignment.png)
+- **3×2 Close-Up Detail Audit Plate:** [`validation/comparisons/checkpoint1_detail_comparison.png`](../comparisons/checkpoint1_detail_comparison.png)
+- **Multi-Resolution Mobile Legibility Plate (`512 / 256 / 128 px`):** [`validation/comparisons/checkpoint1_multi_size.png`](../comparisons/checkpoint1_multi_size.png)
 - **Genuine Native Rive GPU Renders:**
-  - [`validation/screenshots/qa_1000.png`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/screenshots/qa_1000.png) (`1000 × 1000 px`)
-  - [`validation/screenshots/qa_512.png`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/screenshots/qa_512.png) (`512 × 512 px`)
-  - [`validation/screenshots/qa_256.png`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/screenshots/qa_256.png) (`256 × 256 px`)
-  - [`validation/screenshots/qa_128.png`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/screenshots/qa_128.png) (`128 × 128 px`)
+  - [`validation/screenshots/qa_1000.png`](../screenshots/qa_1000.png) (`1000 × 1000 px`)
+  - [`validation/screenshots/qa_512.png`](../screenshots/qa_512.png) (`512 × 512 px`)
+  - [`validation/screenshots/qa_256.png`](../screenshots/qa_256.png) (`256 × 256 px`)
+  - [`validation/screenshots/qa_128.png`](../screenshots/qa_128.png) (`128 × 128 px`)

@@ -12,7 +12,7 @@ export default defineConfig({
     host: '127.0.0.1',
   },
   optimizeDeps: {
-    exclude: ['@rive-app/webgl2'],
+    include: ['@rive-app/webgl2'],
   },
   build: {
     chunkSizeWarningLimit: 750,

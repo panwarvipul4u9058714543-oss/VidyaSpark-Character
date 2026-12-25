@@ -22,11 +22,11 @@
 
 | File | Exact Disk Size | SHA-256 / Integrity Check |
 |---|---:|---|
-| [`exports/runtime/vidyaspark_newton.riv`](file:///Users/apple/Downloads/VidyaSpark-Character/exports/runtime/vidyaspark_newton.riv) | `193,029 B` (`188.5 KB`) | Valid `RIVE\x07\x06` header; `≤ 500 KB` mobile budget; SHA-256 `5690a017347b1f91ef3c3e6ee18d73992918ec7d40dbe3cf57249d605d60c9e4` |
-| [`playground/public/assets/vidyaspark_newton.riv`](file:///Users/apple/Downloads/VidyaSpark-Character/playground/public/assets/vidyaspark_newton.riv) | `193,029 B` (`188.5 KB`) | **Byte-identical** match to `exports/runtime/vidyaspark_newton.riv` |
-| [`exports/editable/vidyaspark_newton.rev`](file:///Users/apple/Downloads/VidyaSpark-Character/exports/editable/vidyaspark_newton.rev) | `365,744 B` (`357.2 KB`) | Valid Rive Editor archive (`ART` payload header) |
-| [`exports/runtime/vidyaspark_newton_neutral.riv`](file:///Users/apple/Downloads/VidyaSpark-Character/exports/runtime/vidyaspark_newton_neutral.riv) | `125,104 B` (`122.2 KB`) | Approved Checkpoint 1 Neutral Lock backup preserved intact |
-| [`exports/editable/vidyaspark_newton_neutral.rev`](file:///Users/apple/Downloads/VidyaSpark-Character/exports/editable/vidyaspark_newton_neutral.rev) | `209,140 B` (`204.2 KB`) | Approved Checkpoint 1 Neutral Lock `.rev` backup preserved intact |
+| [`exports/runtime/vidyaspark_newton.riv`](../../exports/runtime/vidyaspark_newton.riv) | `193,029 B` (`188.5 KB`) | Valid `RIVE\x07\x06` header; `≤ 500 KB` mobile budget; SHA-256 `5690a017347b1f91ef3c3e6ee18d73992918ec7d40dbe3cf57249d605d60c9e4` |
+| [`playground/public/assets/vidyaspark_newton.riv`](../../playground/public/assets/vidyaspark_newton.riv) | `193,029 B` (`188.5 KB`) | **Byte-identical** match to `exports/runtime/vidyaspark_newton.riv` |
+| [`exports/editable/vidyaspark_newton.rev`](../../exports/editable/vidyaspark_newton.rev) | `365,744 B` (`357.2 KB`) | Valid Rive Editor archive (`ART` payload header) |
+| [`exports/runtime/vidyaspark_newton_neutral.riv`](../../exports/runtime/vidyaspark_newton_neutral.riv) | `125,104 B` (`122.2 KB`) | Approved Checkpoint 1 Neutral Lock backup preserved intact |
+| [`exports/editable/vidyaspark_newton_neutral.rev`](../../exports/editable/vidyaspark_newton_neutral.rev) | `209,140 B` (`204.2 KB`) | Approved Checkpoint 1 Neutral Lock `.rev` backup preserved intact |
 
 ---
 
@@ -55,11 +55,11 @@ Executed independently via Chrome DevTools Protocol against `npx vite preview` (
 ## 4. Complete QA Evidence Archive
 
 - **Detailed Stage Reports:**
-  - Checkpoint 1 Neutral Audit: [`validation/test-results/checkpoint1_qa_report.md`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/test-results/checkpoint1_qa_report.md)
-  - Phases 5–11 Rig Audit: [`validation/test-results/rig_qa_report.md`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/test-results/rig_qa_report.md)
+  - Checkpoint 1 Neutral Audit: [`validation/test-results/checkpoint1_qa_report.md`](checkpoint1_qa_report.md)
+  - Phases 5–11 Rig Audit: [`validation/test-results/rig_qa_report.md`](rig_qa_report.md)
 - **Live Playground Visual QA Plates & Captures:**
-  - 2×2 Summary Plate: [`validation/comparisons/playground_live_qa.png`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/comparisons/playground_live_qa.png)
-  - Mobile `390×844` Live Capture: [`validation/screenshots/playground/live_mobile_390.png`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/screenshots/playground/live_mobile_390.png)
+  - 2×2 Summary Plate: [`validation/comparisons/playground_live_qa.png`](../comparisons/playground_live_qa.png)
+  - Mobile `390×844` Live Capture: [`validation/screenshots/playground/live_mobile_390.png`](../screenshots/playground/live_mobile_390.png)
   - Desktop Live Captures: `validation/screenshots/playground/live_{1x_neutral,1x_educational,1x_debug_invalid,3x_multi_dark}.png`
 - **Rig & Checkpoint 1 Contact Sheets:**
   - `validation/comparisons/checkpoint1_{side_by_side,cheeks_comparison,overlay_alignment,detail_comparison,multi_size}.png`

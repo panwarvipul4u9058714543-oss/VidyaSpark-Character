@@ -1,8 +1,8 @@
 # VidyaSpark 2.5D Interactive Character — Technical Character Specification
 
 **Character:** Caricature Sir Isaac Newton (VidyaSpark 2.5D Interactive AI Tutor)  
-**Ultimate Visual Authority (`#1 Original`):** [`references/original/fbc58034a3871f099f91b4a0f9d313b1.jpg`](file:///Users/apple/Downloads/VidyaSpark-Character/references/original/fbc58034a3871f099f91b4a0f9d313b1.jpg)  
-**Supporting References:** 20 character sheets cataloged in [`documentation/reference_manifest.md`](file:///Users/apple/Downloads/VidyaSpark-Character/documentation/reference_manifest.md)  
+**Ultimate Visual Authority (`#1 Original`):** [`references/original/fbc58034a3871f099f91b4a0f9d313b1.jpg`](../references/original/fbc58034a3871f099f91b4a0f9d313b1.jpg)  
+**Supporting References:** 20 character sheets cataloged in [`documentation/reference_manifest.md`](reference_manifest.md)  
 **Target Runtime:** Rive 2.5D Interactive Rig (Vector-First / Optional Hybrid Wig)
 
 ---

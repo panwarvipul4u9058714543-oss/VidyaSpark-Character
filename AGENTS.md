@@ -2,7 +2,7 @@
 
 This document defines mandatory engineering conventions, asset ownership boundaries, visual identity locks, and verification commands for AI agents and contributors working in `/Users/apple/Downloads/VidyaSpark-Character`.
 
-*(For Rive CLI RML syntax details inside `rive-project/`, also consult [`rive-project/AGENTS.md`](file:///Users/apple/Downloads/VidyaSpark-Character/rive-project/AGENTS.md) and [`documentation/rive_rig_architecture_spec.md`](file:///Users/apple/Downloads/VidyaSpark-Character/documentation/rive_rig_architecture_spec.md).)*
+*(For Rive CLI RML syntax details inside `rive-project/`, also consult [`rive-project/AGENTS.md`](rive-project/AGENTS.md) and [`documentation/rive_rig_architecture_spec.md`](documentation/rive_rig_architecture_spec.md).)*
 
 ---
 

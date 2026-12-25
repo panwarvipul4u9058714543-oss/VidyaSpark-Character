@@ -1,11 +1,11 @@
 # VidyaSpark 2.5D Interactive Character — Reference Coverage Matrix (Final)
 
 **Last Updated:** 2026-12-23 (Post-Final QA Certification)  
-**Source Inventory:** [`documentation/reference_manifest.md`](file:///Users/apple/Downloads/VidyaSpark-Character/documentation/reference_manifest.md) (21 reference images; 0 videos; 0 PSD/SVG files)  
+**Source Inventory:** [`documentation/reference_manifest.md`](reference_manifest.md) (21 reference images; 0 videos; 0 PSD/SVG files)  
 **QA Evidence Basis:**
-- **Checkpoint 1 Neutral Identity (`#22`):** [`validation/test-results/checkpoint1_qa_report.md`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/test-results/checkpoint1_qa_report.md) (`PASS` 13/13)
-- **Full 2.5D Rig Round 2 (`#33`):** [`validation/test-results/rig_qa_report.md`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/test-results/rig_qa_report.md) (`PASS` 7/7 contact sheets; Neutral Lock MAE `0.28%`)
-- **Final System & Live Chrome WebGL2 Playground QA (`#36`):** [`validation/test-results/final_system_qa_report.md`](file:///Users/apple/Downloads/VidyaSpark-Character/validation/test-results/final_system_qa_report.md) (`19/19` ViewModel bound, `18/18` Vitest, `60.2 FPS`)
+- **Checkpoint 1 Neutral Identity (`#22`):** [`validation/test-results/checkpoint1_qa_report.md`](../validation/test-results/checkpoint1_qa_report.md) (`PASS` 13/13)
+- **Full 2.5D Rig Round 2 (`#33`):** [`validation/test-results/rig_qa_report.md`](../validation/test-results/rig_qa_report.md) (`PASS` 7/7 contact sheets; Neutral Lock MAE `0.28%`)
+- **Final System & Live Chrome WebGL2 Playground QA (`#36`):** [`validation/test-results/final_system_qa_report.md`](../validation/test-results/final_system_qa_report.md) (`19/19` ViewModel bound, `18/18` Vitest, `60.2 FPS`)
 - **Spec §33 Reference-vs-Rive Plates (`#39`):** `validation/comparisons/reference_vs_rive_{expressions,gestures,head_perspective,visemes,educational}.png`
 
 **Honest Status Legend:**

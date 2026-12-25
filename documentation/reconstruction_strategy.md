@@ -1,8 +1,8 @@
 # VidyaSpark 2.5D Interactive Character — Reconstruction Strategy
 
 **Character:** Caricature Sir Isaac Newton (VidyaSpark 2.5D Interactive AI Tutor)  
-**Primary Visual Authority:** [`references/original/fbc58034a3871f099f91b4a0f9d313b1.jpg`](file:///Users/apple/Downloads/VidyaSpark-Character/references/original/fbc58034a3871f099f91b4a0f9d313b1.jpg)  
-**Target Toolchain:** Rive CLI `1.16.0` (Authenticated via `rive login`; Native RML + GPU Headless Verification + Direct `.riv`/`.rev` Disk Exports — see [`documentation/environment_and_rive_capabilities.md`](file:///Users/apple/Downloads/VidyaSpark-Character/documentation/environment_and_rive_capabilities.md))
+**Primary Visual Authority:** [`references/original/fbc58034a3871f099f91b4a0f9d313b1.jpg`](../references/original/fbc58034a3871f099f91b4a0f9d313b1.jpg)  
+**Target Toolchain:** Rive CLI `1.16.0` (Authenticated via `rive login`; Native RML + GPU Headless Verification + Direct `.riv`/`.rev` Disk Exports — see [`documentation/environment_and_rive_capabilities.md`](environment_and_rive_capabilities.md))
 
 ---
 
@@ -76,7 +76,7 @@ Built for direct Phase 5 rigging without re-drawing:
 > [!WARNING]
 > **Pre-Commercial-Launch Compliance Reminder — VectorStock Reference Rights**
 >
-> The `#1 Original Approved Character Image` provided in the project Google Drive folder — [`references/original/fbc58034a3871f099f91b4a0f9d313b1.jpg`](file:///Users/apple/Downloads/VidyaSpark-Character/references/original/fbc58034a3871f099f91b4a0f9d313b1.jpg) — contains a **VectorStock stock-preview watermark banner** across rows `y = 1000..1079` bearing the stock identifier **`VectorStock.com/22653990`**.
+> The `#1 Original Approved Character Image` provided in the project Google Drive folder — [`references/original/fbc58034a3871f099f91b4a0f9d313b1.jpg`](../references/original/fbc58034a3871f099f91b4a0f9d313b1.jpg) — contains a **VectorStock stock-preview watermark banner** across rows `y = 1000..1079` bearing the stock identifier **`VectorStock.com/22653990`**.
 >
 > - **Clean Engineering Handling:** Our reconstruction strictly excludes the watermark banner and authors 100% original Rive vector geometry (`artwork/vector/` + `rive-project/scene.rml`) without copying or embedding any pixels from the preview file.
 > - **Legal / Commercial Clearance Reminder (Reviewed by User):** Because the character design closely replicates the visual identity of VectorStock asset `#22653990` (as directed for Checkpoint 1 fidelity), ensure one of the following is in place before public/commercial VidyaSpark launch:
